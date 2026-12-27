@@ -3,103 +3,83 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Natural Honey India | Pure Natural Honey</title>
+<meta name="theme-color" content="#4a260f">
+<title>Natural Honey India | Pure Honey</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#fffaf0;color:#342512}
-header{background:#75420b;color:white;text-align:center;padding:25px 12px}
-header h1{color:#ffd34e;margin:8px;font-size:30px}
-nav{background:#402509;padding:14px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{padding:55px 18px;text-align:center;background:linear-gradient(120deg,#fff0b5,#f6c64d)}
-.hero h2{font-size:32px;color:#75420b}
-.btn{display:inline-block;background:#198b43;color:white;padding:13px 22px;border-radius:8px;text-decoration:none;margin:8px}
-section{padding:30px 16px;text-align:center}
-h2{color:#75420b}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;max-width:1000px;margin:auto}
-.product{background:white;padding:18px 10px;border-radius:12px;box-shadow:0 2px 10px #ddd}
-.product .emoji{font-size:35px}
-.product h3{font-size:17px}
-.product p{font-size:13px}
-.states{line-height:2;font-weight:bold}
-footer{background:#402509;color:white;text-align:center;padding:25px}
+:root{--brown:#4a260f;--gold:#d99b28;--cream:#fff8e9;--ink:#2d2118;--green:#28784b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fffdf8}
+header{background:linear-gradient(120deg,#3d1e0b,#81501d);color:#fff;text-align:center;padding:28px 16px}
+header .bee{font-size:28px}header h1{margin:7px 0;color:#ffdf87;letter-spacing:1.5px}header p{margin:6px 0;font-size:14px}
+nav{background:#26170e;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:12px}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+.hero{padding:54px 18px;text-align:center;background:linear-gradient(110deg,#fff1bd,#f4cf70)}
+.hero h2{font-size:clamp(26px,4vw,40px);margin:0 0 12px;color:#593313}.hero p{max-width:680px;margin:0 auto 20px;line-height:1.6}
+.btn{display:inline-block;background:var(--green);color:white;border:0;border-radius:7px;padding:11px 17px;text-decoration:none;font-weight:bold;cursor:pointer}
+.btn.secondary{background:var(--brown)}.wrap{max-width:1160px;margin:auto;padding:34px 18px}
+.section-title{text-align:center;margin:0 0 8px;color:#563114;font-size:28px}.sub{text-align:center;color:#75695d;margin:0 0 25px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:20px}
+input,select,textarea{font:inherit;padding:10px;border:1px solid #d9c8ae;border-radius:6px;background:white;max-width:100%}
+#search{min-width:220px;flex:1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{border:1px solid #eadcc7;border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 5px 18px #4a260f0d}
+.jararea{height:155px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#fff9e9,#f8e5bb);position:relative}
+.jar{width:82px;height:104px;position:relative;border-radius:13px 13px 18px 18px;border:3px solid #a86a20;background:linear-gradient(90deg,#c77a16,#f7c34e 35%,#d98b1b 75%,#a95b12);box-shadow:inset 9px 0 10px #fff7b055,0 8px 12px #6c3d1830}
+.jar:before{content:"";position:absolute;top:-13px;left:13px;width:50px;height:15px;border-radius:4px;background:repeating-linear-gradient(90deg,#4c2b15 0 5px,#70431d 5px 8px);border:1px solid #321b0c}
+.jar:after{content:"NHI";position:absolute;left:7px;right:7px;top:39px;text-align:center;background:#fff2cf;color:#5b3516;font-size:13px;font-weight:bold;padding:7px 0;border:1px solid #b57b2d}
+.cardbody{padding:15px}.card h3{margin:0 0 8px;color:#563114;font-size:18px}.desc{font-size:13px;color:#74685d;min-height:36px;line-height:1.4}
+.price{font-size:14px;font-weight:bold;margin:12px 0;color:#2b6a43}.buyrow{display:flex;gap:8px;align-items:center}.buyrow select{width:100px}.buyrow .btn{flex:1;text-align:center;padding:10px 7px;font-size:13px}
+.info{background:var(--cream);border-radius:12px;padding:22px;line-height:1.7}
+footer{background:#28170c;color:#f9e9ca;text-align:center;padding:25px 15px;margin-top:25px}
+#adminPanel{display:none;background:#f7f0e5;border:2px solid #d9b66c;border-radius:12px;padding:20px;margin-top:24px}
+.adminGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.adminItem{background:#fff;padding:12px;border-radius:8px;border:1px solid #e6d8c3}
+.adminItem label{display:block;font-size:12px;margin:7px 0 4px}.adminItem input{width:100%}
+.notice{font-size:13px;color:#6d5b49;line-height:1.5}
+@media(max-width:560px){nav{gap:14px}.hero{padding:38px 14px}.wrap{padding:27px 13px}.toolbar{align-items:stretch}}
 </style>
 </head>
 <body>
-
-<header>
-<div style="font-size:45px">🐝 🍯</div>
-<h1>NATURAL HONEY INDIA</h1>
-<p>Pure Nectar, Honestly Shared</p>
-<p>Pure Honey | Beekeeping | Honey Farming</p>
-</header>
-
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#products">Honey Products</a>
-<a href="#farms">Our Farms</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<div class="hero" id="home">
-<h2>Welcome to Natural Honey India</h2>
-<p>Discover the Natural Taste of Pure Honey</p>
-<p>We produce our own honey and source quality honey from beekeepers.</p>
-<a class="btn" href="#products">Explore Honey</a>
-<a class="btn" href="https://wa.me/916200461918">Order on WhatsApp</a>
-</div>
-
-<section id="about">
-<h2>About Natural Honey India</h2>
-<p>Natural Honey India is a honey production and beekeeping business. We produce honey from our own bee farms and also purchase honey from beekeepers. Our goal is to connect quality honey with customers across India.</p>
-</section>
-
-<section id="products">
-<h2>Our 15 Honey Varieties</h2>
-<div class="products">
-<div class="product"><div class="emoji">🍯</div><h3>Mustard Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Litchi Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Eucalyptus Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Multiflora Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Sunflower Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Acacia Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Jamun Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Neem Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Tulsi Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Forest Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Himalayan Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Ajwain Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Coriander Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Sesame Honey</h3></div>
-<div class="product"><div class="emoji">🍯</div><h3>Wildflower Honey</h3></div>
-</div>
-<p>Contact us for product availability and prices.</p>
-<a class="btn" href="https://wa.me/916200461918">Enquire for Honey</a>
-</section>
-
-<section id="farms">
-<h2>Our Business Locations</h2>
-<p>Our beekeeping and honey sourcing network covers:</p>
-<div class="states">
-Bihar | Jharkhand | Uttar Pradesh<br>
-Jammu & Kashmir | Madhya Pradesh<br>
-Rajasthan | West Bengal
-</div>
-</section>
-
-<section id="contact">
-<h2>Contact Natural Honey India</h2>
-<p>For Honey Orders, Business Enquiries and Supplier Registration</p>
-<p><b>Phone: 62004 61918</b></p>
-<a class="btn" href="https://wa.me/916200461918">Chat on WhatsApp</a>
-</section>
-
-<footer>
-<h3>NATURAL HONEY INDIA 🐝</h3>
-<p>Pure Nectar, Honestly Shared</p>
-<p>© 2026 Natural Honey India. All Rights Reserved.</p>
-</footer>
-
-</body>
-</html>
+<header><div class="bee">🐝 🍯</div><h1 id="brandTitle">NATURAL HONEY INDIA</h1><p>Pure Nectar, Honestly Shared</p><p>Pure Honey | Beekeeping | Honey Farming</p></header>
+<nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Honey Products</a><a href="#farms">Our Farms</a><a href="#contact">Contact</a></nav>
+<section class="hero" id="home"><h2>Welcome to Natural Honey India</h2><p>Discover the natural taste of honey. We produce our own honey and also source quality honey from beekeepers and farmers.</p><a class="btn" href="#products">Explore Honey</a> <a class="btn secondary" id="heroWA" href="https://wa.me/916200461918">Order on WhatsApp</a></section>
+<main>
+<section class="wrap" id="about"><h2 class="section-title">About Natural Honey India</h2><p class="sub">Connecting quality honey producers with customers across India.</p><div class="info">Natural Honey India works with honey production, beekeeping and farmer networks. We produce honey from our own work and source selected honey from beekeepers. Product availability, origin and batch details can be confirmed before ordering.</div></section>
+<section class="wrap" id="products"><h2 class="section-title">Our 15 Honey Varieties</h2><p class="sub">Choose your honey and pack size. Prices can be updated from Admin Management.</p>
+<div class="toolbar"><input id="search" placeholder="Search honey variety..." oninput="renderProducts()"><span id="count"></span></div><div class="grid" id="productGrid"></div></section>
+<section class="wrap" id="farms"><h2 class="section-title">Our Network & Delivery Areas</h2><p class="sub">Serving customers and working with beekeepers across India.</p><div class="info"><p id="locationsText">Bihar, Jharkhand, Uttar Pradesh, Jammu & Kashmir, Madhya Pradesh, Rajasthan and West Bengal.</p><p>Contact us to confirm delivery availability for your PIN code.</p></div></section>
+<section class="wrap" id="contact"><h2 class="section-title">Contact & Orders</h2><div class="info" style="text-align:center"><p>For product details, bulk enquiries and orders:</p><h3 id="phoneText">62004 61918</h3><a class="btn" id="contactWA" href="https://wa.me/916200461918">Chat on WhatsApp</a></div></section>
+<section class="wrap"><div style="text-align:center"><button class="btn secondary" onclick="adminLogin()">Admin Management</button></div>
+<div id="adminPanel"><h2>Admin Management</h2><p class="notice">Edit prices, product descriptions, contact number and delivery areas on this device. Press Save Changes after editing. This starter version saves changes only in this browser; shared online admin updates need a secure database and login.</p>
+<h3>Product prices & information</h3><div class="adminGrid" id="adminProducts"></div>
+<h3>Business settings</h3><div class="adminGrid"><div class="adminItem"><label>WhatsApp number (country code + number)</label><input id="adminPhone" placeholder="916200461918"></div><div class="adminItem"><label>Delivery locations</label><textarea id="adminLocations" rows="3"></textarea></div><div class="adminItem"><label>Business name</label><input id="adminBrand"></div></div>
+<p style="margin-top:16px"><button class="btn" onclick="saveAdmin()">Save Changes</button> <button class="btn secondary" onclick="resetData()">Reset Demo Data</button></p><p id="saveStatus" class="notice"></p></div></section>
+</main><footer>© <span id="year"></span> Natural Honey India · Pure Honey, Honestly Shared</footer>
+<script>
+const defaults=[
+["Mustard Honey","Bold, rich flavour. Ask us for harvest and batch details."],
+["Litchi Honey","A delicate floral honey sourced during litchi flowering."],
+["Eucalyptus Honey","Distinctive aroma and a naturally strong flavour."],
+["Multiflora Honey","A blend of nectar collected from multiple flowers."],
+["Sunflower Honey","Golden honey with a mild, pleasant taste."],
+["Acacia Honey","Light-coloured honey with a gentle flavour."],
+["Jamun Honey","A distinctive seasonal honey; availability may vary."],
+["Neem Honey","A variety with a characteristic herbal floral profile."],
+["Tulsi Honey","Aromatic honey sourced during tulsi flowering."],
+["Forest Honey","Honey collected from forest floral sources."],
+["Himalayan Honey","Seasonal honey sourced from Himalayan regions."],
+["Ajwain Honey","A distinctive variety with a bold aroma."],
+["Coriander Honey","A mild floral honey from coriander blossoms."],
+["Sesame Honey","Honey sourced during sesame flowering."],
+["Wildflower Honey","A naturally varied honey from wild blossoms."]
+].map((x,i)=>({id:i+1,name:x[0],description:x[1],price500:"",price1000:""}));
+let data=loadData();
+function loadData(){try{const x=JSON.parse(localStorage.getItem("nhi_store"));if(x&&x.products?.length===15)return x}catch(e){}return {products:defaults,phone:"916200461918",locations:"Bihar, Jharkhand, Uttar Pradesh, Jammu & Kashmir, Madhya Pradesh, Rajasthan and West Bengal.",brand:"NATURAL HONEY INDIA"}}
+function money(v){return v?("₹"+Number(v).toLocaleString("en-IN")):"Ask for price"}
+function renderProducts(){const q=(document.getElementById("search").value||"").toLowerCase();const list=data.products.filter(p=>(p.name+" "+p.description).toLowerCase().includes(q));document.getElementById("count").textContent=list.length+" varieties";document.getElementById("productGrid").innerHTML=list.map(p=>`<article class="card"><div class="jararea"><div class="jar" aria-label="Honey bottle illustration"></div></div><div class="cardbody"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description)}</div><div class="price">500 g: ${money(p.price500)}<br>1 kg: ${money(p.price1000)}</div><div class="buyrow"><select id="size${p.id}"><option value="500 g">500 g</option><option value="1 kg">1 kg</option></select><button class="btn" onclick="order(${p.id})">Order</button></div></div></article>`).join("")}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function order(id){const p=data.products.find(x=>x.id===id);const size=document.getElementById("size"+id).value;const price=size==="500 g"?p.price500:p.price1000;const msg=`Namaste Natural Honey India,%0A I want to enquire/order:%0AProduct: ${encodeURIComponent(p.name)}%0APack: ${encodeURIComponent(size)}%0APrice shown: ${encodeURIComponent(price?money(price):"Please share price")}%0AName:%0ADelivery location/PIN code:`;window.open("https://wa.me/"+data.phone+"?text="+msg,"_blank")}
+function adminLogin(){const pin=prompt("Enter demo admin PIN (default: 6200)");if(pin!=="6200"){alert("Incorrect PIN");return}document.getElementById("adminPanel").style.display="block";document.getElementById("adminPanel").scrollIntoView({behavior:"smooth"});renderAdmin()}
+function renderAdmin(){document.getElementById("adminProducts").innerHTML=data.products.map(p=>`<div class="adminItem"><strong>${esc(p.name)}</strong><label>500 g price (₹)</label><input type="number" min="0" step="1" id="p500_${p.id}" value="${esc(p.price500)}"><label>1 kg price (₹)</label><input type="number" min="0" step="1" id="p1000_${p.id}" value="${esc(p.price1000)}"><label>Short information</label><textarea id="desc_${p.id}" rows="3">${esc(p.description)}</textarea></div>`).join("");document.getElementById("adminPhone").value=data.phone;document.getElementById("adminLocations").value=data.locations;document.getElementById("adminBrand").value=data.brand}
+function saveAdmin(){data.products.forEach(p=>{p.price500=document.getElementById("p500_"+p.id).value;p.price1000=document.getElementById("p1000_"+p.id).value;p.description=document.getElementById("desc_"+p.id).value});data.phone=document.getElementById("adminPhone").value.replace(/\D/g,"");data.locations=document.getElementById("adminLocations").value;data.brand=document.getElementById("adminBrand").value;localStorage.setItem("nhi_store",JSON.stringify(data));applySettings();renderProducts();document.getElementById("saveStatus").textContent="Changes saved in this browser."}
+function applySettings(){document.getElementById("phoneText").textContent=data.phone;document.getElementById("locationsText").textContent=data.locations;document.getElementById("brandTitle").textContent=data.brand;["heroWA","contactWA"].forEach(id=>document.getElementById(id).href="https://wa.me/"+data.phone)}
+function resetData(){if(!confirm("Reset all local edits to demo defaults?"))return;localStorage.removeItem("nhi_store");data=loadData();renderAdmin();renderProducts();applySettings()}
+document.getElementById("year").textContent=new Date().getFullYear();applySettings();renderProducts();
+</script></body></html>
